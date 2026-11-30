@@ -36,6 +36,16 @@ app.get("/order/:name", (request, response) => {
     const index = orders.findIndex(order => order.name === name);
     response.send(orders[index]);
 })
+app.delete("/order/:name", (request, response) => {
+    const name = request.params.name;
+    const index = orders.findIndex(order => order.name === name);
+    if(index !== -1){
+        orders.splice(index, 1);
+        response.send(`${name} Order Deleted Successfully`);
+    }else{
+        response.send(`Not deleted your requesting person details`);
+    }
+})
 app.listen(3000, () => {
     console.log(`Server is Running on http://localhost:3000`);
 })

@@ -5,7 +5,7 @@ POST  http://localhost:3000/order
 Content-Type: application/json
 
 {
-    "name": "keerthi",
+    "name": "vilas",
     "item": "Coffee"
 }
 ###
@@ -20,3 +20,6 @@ Content-Type: application/json
 }
 ###
 GET  http://localhost:3000/order/vilas
+
+###
+DELETE  http://localhost:3000/order/vilas
