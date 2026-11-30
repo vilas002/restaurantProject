@@ -46,6 +46,13 @@ app.delete("/order/:name", (request, response) => {
         response.send(`Not deleted your requesting person details`);
     }
 })
+app.get("/order", (request, response) => {
+    if(orders.length > 0){
+        response.send(orders);
+    }else{
+        response.send(`There is no orders now`);
+    }
+})
 app.listen(3000, () => {
     console.log(`Server is Running on http://localhost:3000`);
 })

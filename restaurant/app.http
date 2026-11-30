@@ -23,3 +23,6 @@ GET  http://localhost:3000/order/vilas
 
 ###
 DELETE  http://localhost:3000/order/vilas
+
+###
+GET  http://localhost:3000/order
