@@ -5,6 +5,8 @@ POST  http://localhost:3000/order
 Content-Type: application/json
 
 {
-    "name": "vilas",
-    "item": "Tea"
+    "name": "Kumar",
+    "item": "Coffee"
 }
+###
+GET http://localhost:3000/order/count
