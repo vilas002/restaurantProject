@@ -1,28 +1,28 @@
-GET  http://localhost:3000
+# GET  http://localhost:3000
+
+# ###
+# POST  http://localhost:3000/order
+# Content-Type: application/json
+
+# {
+#     "name": "vilas",
+#     "item": "Coffee"
+# }
+# ###
+# GET http://localhost:3000/order/count
+
+# ###
+# PUT http://localhost:3000/order/vilas 
+# Content-Type: application/json
+
+# {
+#     "item":"idly"
+# }
+# ###
+# GET  http://localhost:3000/order/vilas
+
+# ###
+# DELETE  http://localhost:3000/order/vilas
 
 ###
 POST  http://localhost:3000/order
-Content-Type: application/json
-
-{
-    "name": "vilas",
-    "item": "Coffee"
-}
-###
-GET http://localhost:3000/order/count
-
-###
-PUT http://localhost:3000/order/vilas 
-Content-Type: application/json
-
-{
-    "item":"idly"
-}
-###
-GET  http://localhost:3000/order/vilas
-
-###
-DELETE  http://localhost:3000/order/vilas
-
-###
-GET  http://localhost:3000/order
