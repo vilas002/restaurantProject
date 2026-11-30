@@ -16,6 +16,20 @@ app.post("/order", (request, response) => {
 app.get("/order/count", (request, response) => {
     response.send(`Number of orders till Now Taken ${orders.length}`)
 })
+
+app.put("/order/:name", (request, response) => {
+    const name = request.params.name;
+    const item = request.body.item;
+    console.log(name);
+    const index = orders.findIndex(order => order.name === name);
+    console.log(index);
+    if(index !== -1){
+        orders[index].item = item;
+        response.send("order is Updated Successfully");
+    }else{
+        response.send(`Order not Updated `)
+    }
+})
 app.listen(3000, () => {
     console.log(`Server is Running on http://localhost:3000`);
 })
