@@ -30,6 +30,12 @@ app.put("/order/:name", (request, response) => {
         response.send(`Order not Updated `)
     }
 })
+
+app.get("/order/:name", (request, response) => {
+    const name = request.params.name;
+    const index = orders.findIndex(order => order.name === name);
+    response.send(orders[index]);
+})
 app.listen(3000, () => {
     console.log(`Server is Running on http://localhost:3000`);
 })
